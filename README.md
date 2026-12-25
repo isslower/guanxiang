@@ -13,3 +13,5 @@
 5. 发布后检查首页及改动页面是否正常访问。
 
 本仓库不接收源码、内容库、依赖目录或本地构建日志。
+
+Hexo 主题 [isslower/hexo-theme-guanxiang](https://github.com/isslower/hexo-theme-guanxiang) 独立维护，不参与当前 Astro 主站发版。

@@ -1,4 +1,4 @@
-const VERSION='4368b29643ac';
+const VERSION='9d62c15280d8';
 const SHELL=`guanxiang-astro-${VERSION}-shell`;
 const VISITS=`guanxiang-astro-${VERSION}-visits`;
 const MAX_VISITS=40;
